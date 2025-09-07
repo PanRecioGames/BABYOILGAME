@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BabyOilGame</title>
+  <link rel="stylesheet" href="NiggaGame.css">
+  <link rel="icon" href="babyoil.ico">
+</head>
+<body>
+  <h1 class="Name">BabyOilGame</h1>
+  <div id="scoreBoard">Puntuación: 0</div>
+
+  <!-- Pantalla de inicio -->
+  <div id="startScreen">
+    <div class="startBox">
+      <h1>
+        <img src="pdiddy.jpg" alt="Logo" class="gameLogo">
+        BABYOILGAME
+      </h1>
+      <input type="text" id="playerName" placeholder="Escribe tu nombre">
+      <button id="startBtn">▶ Jugar</button>
+      <button id="infoBtn">ℹ️ Instrucciones</button>
+    </div>
+  </div>
+
+  <!-- Pantalla de info -->
+  <div id="infoScreen">
+    <div class="infoBox">
+      <h2>ℹ️ Instrucciones</h2>
+      <p>
+        👉 Usa las flechas para mover la serpiente.<br>
+        👉 Come la comida para crecer.<br>
+        👉 No choques contigo mismo ni con las paredes.<br>
+        👉 El Juego Es Infinito!!<br>
+      </p>
+      <button id="closeInfoBtn">Cerrar</button>
+    </div>
+  </div>
+
+  <canvas id="gameCanvas" width="1100" height="520"></canvas>
+  <div id="scoreTable">
+    <h3>Ranking</h3>
+    <ul id="rankingList"></ul>
+  </div>
+
+  <audio id="eatSound" src="eat.mp3"></audio>
+
+  <!-- Imágenes -->
+  <img id="snakeHead" src="pdiddy.jpg" style="display:none">
+  <img id="snakeBody" src="cuerpo.png" style="display:none">
+  <img id="foodImg" src="babyoil.png" style="display:none">
+
+  <!-- Firebase CDN -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-analytics-compat.js"></script>
+
+<script>
+  const firebaseConfig = {
+    apiKey: "AIzaSyDpAWOvHm-o8_rLmsagOMB-3XaWlfn-z-o",
+    authDomain: "babyoilgame.firebaseapp.com",
+    databaseURL: "https://babyoilgame-default-rtdb.europe-west1.firebasedatabase.app",
+    projectId: "babyoilgame",
+    storageBucket: "babyoilgame.appspot.com",
+    messagingSenderId: "454605119876",
+    appId: "1:454605119876:web:8065935d3e8aa115827dd1",
+    measurementId: "G-QVS6V9RXRF"
+  };
+
+  firebase.initializeApp(firebaseConfig);
+  const database = firebase.database();
+  const analytics = firebase.analytics();
+</script>
+
+<script src="NiggaGame.js"></script>
+<script src="config.js"></script>
+
+</body>

@@ -1,0 +1,178 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background-color: #222;
+  color: #fff;
+}
+
+canvas {
+  background-color: #000;
+  margin-top: 20px;
+  border: 3px solid #fff;
+}
+
+#scoreBoard {
+  font-family: 'Arial', sans-serif;
+  font-size: 24px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 10px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+  margin-bottom: 10px;
+  text-align: center;
+  width: fit-content;
+  box-shadow:
+      0 0 5px cyan, 
+      0 0 7px cyan,
+      0 0 15px white,
+      0 0 30px cyan;
+}
+
+.Name{
+    color: #D6D6D6;
+    text-shadow: 0px 4px 4px white;
+}
+
+/* Pantalla inicial */
+#startScreen {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.startBox {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 30px 50px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.8);
+}
+
+.startBox h1 {
+  margin-bottom: 20px;
+  font-size: 32px;
+  font-family: 'Arial', sans-serif;
+}
+
+.startBox button {
+  display: block;
+  margin: 10px auto;
+  padding: 10px 20px;
+  font-size: 20px;
+  background: #444;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.startBox button:hover {
+  background: #666;
+}
+
+#infoScreen {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  display: none; /* oculto por defecto */
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.infoBox {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 25px 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.7);
+  max-width: 400px;
+}
+
+.infoBox h2 {
+  margin-bottom: 15px;
+}
+
+.infoBox button {
+  margin-top: 20px;
+  padding: 8px 16px;
+  font-size: 18px;
+  background: #444;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.infoBox button:hover {
+  background: #666;
+}
+
+.gameLogo {
+  width: 60px;  /* ajusta tamaño */
+  height: auto;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+#scoreTable {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  width: 200px;
+  max-height: 500px;
+  overflow-y: auto;
+}
+#scoreTable ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+#scoreTable li {
+  margin: 5px 0;
+}
+
+#playerName {
+  width: 220px;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+  font-size: 18px;
+  font-family: 'Arial', sans-serif;
+  border: 2px solid #fff;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  outline: none;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+#playerName::placeholder {
+  color: #ddd;
+  font-style: italic;
+}
+
+#playerName:focus {
+  border-color: #ff0;
+  box-shadow: 0 0 10px #ff0;
+  background: rgba(0,0,0,0.7);
+}
